@@ -1,0 +1,536 @@
+airport_code,airport_name,city,state_code,region,hub_category,service_level,country_code,commercial_service,latest_data_year
+0AK,Pilot Station,Pilot Station,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+16A,Nunapitchuk,Nunapitchuk,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+1G4,Grand Canyon West,Peach Springs,AZ,Southwest,nonhub_primary,primary,US,True,2025
+2A3,Larsen Bay,Larsen Bay,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2023
+2A9,Kotlik,Kotlik,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+4A2,Atmautluak,Atmautluak,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+A61,Tuntutuliak,Tuntutuliak,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+ABE,Lehigh Valley International,Allentown,PA,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+ABI,Abilene Regional,Abilene,TX,Southwest,nonhub_primary,primary,US,True,2025
+ABQ,Albuquerque International Sunport,Albuquerque,NM,Southwest,medium_hub,primary,US,True,2025
+ABR,Aberdeen Regional,Aberdeen,SD,Midwest,nonhub_primary,primary,US,True,2025
+ABY,Southwest Georgia Regional,Albany,GA,Southeast,nonhub_primary,primary,US,True,2025
+ACK,Nantucket Memorial,Nantucket,MA,New England,nonhub_primary,primary,US,True,2025
+ACT,Waco Regional,Waco,TX,Southwest,nonhub_primary,primary,US,True,2025
+ACV,California Redwood Coast-Humboldt County,Arcata,CA,Pacific,nonhub_primary,primary,US,True,2025
+ACY,Atlantic City International,Atlantic City,NJ,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+ADK,Adak,Adak (Naval) Station/Mitchell Field,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+ADQ,Kodiak,Kodiak,AK,Pacific,nonhub_primary,primary,US,True,2025
+AEX,Alexandria International,Alexandria,LA,Southeast,nonhub_primary,primary,US,True,2025
+AFE,Kake,Kake,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+AGS,Augusta Regional at Bush Field,Augusta,GA,Southeast,nonhub_primary,primary,US,True,2025
+AIA,Alliance Municipal,Alliance,NE,Midwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+AKI,Akiak,Akiak,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+AKN,King Salmon,King Salmon,AK,Pacific,nonhub_primary,primary,US,True,2025
+AKP,Anaktuvuk Pass,Anaktuvuk Pass,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+AKW,Klawock,Klawock,AK,Pacific,nonhub_primary,primary,US,True,2025
+ALB,Albany International,Albany,NY,Mid-Atlantic,small_hub,primary,US,True,2025
+ALO,Waterloo Regional,Waterloo,IA,Midwest,nonhub_primary,primary,US,True,2025
+ALS,San Luis Valley Regional/Bergman Field,Alamosa,CO,Mountain West,nonhub_primary,primary,US,True,2025
+ALW,Walla Walla Regional,Walla Walla,WA,Pacific,nonhub_primary,primary,US,True,2025
+AMA,Rick Husband Amarillo International,Amarillo,TX,Southwest,nonhub_primary,primary,US,True,2025
+ANC,Ted Stevens Anchorage International,Anchorage,AK,Pacific,medium_hub,primary,US,True,2025
+ANI,Aniak,Aniak,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+AOO,Altoona/Blair County,Altoona,PA,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+APN,Alpena County Regional,Alpena,MI,Midwest,nonhub_primary,primary,US,True,2025
+AQH,Quinhagak,Quinhagak,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+ART,Watertown International,Watertown,NY,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+ASE,Aspen-Pitkin County/Sardy Field,Aspen,CO,Mountain West,nonhub_primary,primary,US,True,2025
+ATL,Hartsfield/Jackson Atlanta International,Atlanta,GA,Southeast,large_hub,primary,US,True,2025
+ATW,Appleton International,Appleton,WI,Midwest,small_hub,primary,US,True,2025
+ATY,Watertown Regional,Watertown,SD,Midwest,nonhub_primary,primary,US,True,2025
+AUG,Augusta State,Augusta,ME,New England,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+AUK,Alakanuk,Alakanuk,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+AUS,Austin-Bergstrom International,Austin,TX,Southwest,large_hub,primary,US,True,2025
+AVL,Asheville Regional,Asheville,NC,Southeast,small_hub,primary,US,True,2025
+AVP,Wilkes-Barre/Scranton International,Avoca,PA,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+AWI,Wainwright,Wainwright,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+AZO,Kalamazoo/Battle Creek International,Kalamazoo,MI,Midwest,nonhub_primary,primary,US,True,2025
+BBG,Branson,Branson,MO,Midwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2024
+BDL,Bradley International,Windsor Locks,CT,New England,medium_hub,primary,US,True,2025
+BED,Laurence G Hanscom Field,Bedford,MA,New England,nonhub_primary,primary,US,True,2022
+BET,Bethel,Bethel,AK,Pacific,nonhub_primary,primary,US,True,2025
+BFD,Bradford Regional,Bradford,PA,Mid-Atlantic,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+BFF,Scottsbluff/Western Nebraska Regional/Wm B Heilig Field,Scottsbluff,NE,Midwest,nonhub_primary,primary,US,True,2025
+BFI,Boeing Field/King County International,Seattle,WA,Pacific,nonhub_primary,primary,US,True,2025
+BFL,Meadows Field,Bakersfield,CA,Pacific,nonhub_primary,primary,US,True,2025
+BFM,Mobile International,Mobile,AL,Southeast,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2024
+BGM,Greater Binghamton/Edwin A Link Field,Binghamton,NY,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+BGR,Bangor International,Bangor,ME,New England,nonhub_primary,primary,US,True,2025
+BHB,Hancock County/Bar Harbor,Bar Harbor,ME,New England,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+BHM,Birmingham-Shuttlesworth International,Birmingham,AL,Southeast,small_hub,primary,US,True,2025
+BID,Block Island State,Block Island,RI,New England,nonhub_primary,primary,US,True,2025
+BIH,Bishop,Bishop,CA,Pacific,nonhub_primary,primary,US,True,2025
+BIL,Billings Logan International,Billings,MT,Mountain West,small_hub,primary,US,True,2025
+BIS,Bismarck Municipal,Bismarck,ND,Midwest,nonhub_primary,primary,US,True,2025
+BJI,Bemidji Regional,Bemidji,MN,Midwest,nonhub_primary,primary,US,True,2025
+BKW,Raleigh County Memorial,Beckley,WV,Southeast,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+BLI,Bellingham International,Bellingham,WA,Pacific,nonhub_primary,primary,US,True,2025
+BLV,Scott AFB/Midamerica St Louis,Belleville,IL,Midwest,nonhub_primary,primary,US,True,2025
+BMI,Central Il Regional/Bloomington-Normal,Bloomington-Normal Airport,IL,Midwest,nonhub_primary,primary,US,True,2025
+BNA,Nashville International,Nashville,TN,Southeast,large_hub,primary,US,True,2025
+BOI,Boise Air Trml/Gowen Field,Boise,ID,Mountain West,medium_hub,primary,US,True,2025
+BOS,General Edward Lawrence Logan International,Boston,MA,New England,large_hub,primary,US,True,2025
+BPT,Jack Brooks Regional,Beaumont,TX,Southwest,nonhub_primary,primary,US,True,2025
+BQK,Brunswick Golden Isles,Brunswick,GA,Southeast,nonhub_primary,primary,US,True,2025
+BQN,Rafael Hernandez,Aguadilla,PR,US Territories / Other,nonhub_primary,primary,US,True,2025
+BRD,Brainerd Lakes Regional,Brainerd,MN,Midwest,nonhub_primary,primary,US,True,2025
+BRL,Southeast Iowa Regional,Burlington,IA,Midwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+BRO,Brownsville/South Padre Island International,Brownsville,TX,Southwest,nonhub_primary,primary,US,True,2025
+BRW,Wiley Post-Will Rogers Memorial,Barrow,AK,Pacific,nonhub_primary,primary,US,True,2025
+BTM,Bert Mooney,Butte,MT,Mountain West,nonhub_primary,primary,US,True,2025
+BTR,"Baton Rouge Metro, Ryan Field",Baton Rouge,LA,Southeast,nonhub_primary,primary,US,True,2025
+BTV,Patrick Leahy Burlington International,Burlington,VT,New England,small_hub,primary,US,True,2025
+BUF,Buffalo Niagara International,Buffalo,NY,Mid-Atlantic,medium_hub,primary,US,True,2025
+BUR,Bob Hope,Burbank,CA,Pacific,medium_hub,primary,US,True,2025
+BVK,Buckland,Buckland,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+BVU,Boulder City Municipal,Boulder City,NV,Mountain West,nonhub_primary,primary,US,True,2025
+BWI,Baltimore/Washington International Thurgood Marshall,Glen Burnie,MD,Mid-Atlantic,large_hub,primary,US,True,2025
+BZN,Bozeman Yellowstone International,Bozeman,MT,Mountain West,small_hub,primary,US,True,2025
+CAE,Columbia Metro,Columbia,SC,Southeast,small_hub,primary,US,True,2025
+CAK,Akron-Canton Regional,Akron,OH,Midwest,nonhub_primary,primary,US,True,2025
+CDB,Cold Bay,Cold Bay,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+CDC,Cedar City Regional,Cedar City,UT,Mountain West,nonhub_primary,primary,US,True,2025
+CDR,Chadron Municipal,Chadron,NE,Midwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2022
+CDV,Merle K (Mudhole) Smith,Cordova,AK,Pacific,nonhub_primary,primary,US,True,2025
+CEC,Jack McNamara Field,Crescent City,CA,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+CEZ,Cortez Municipal,Cortez,CO,Mountain West,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+CFK,Chefornak,Chefornak,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+CGI,Cape Girardeau Regional,Cape Girardeau,MO,Midwest,nonhub_primary,primary,US,True,2025
+CHA,Lovell Field,Chattanooga,TN,Southeast,small_hub,primary,US,True,2025
+CHO,Charlottesville-Albemarle,Charlottesville-Albemarle Airport,VA,Southeast,nonhub_primary,primary,US,True,2025
+CHS,Charleston AFB/International,Charleston,SC,Southeast,medium_hub,primary,US,True,2025
+CID,The Eastern Iowa,Cedar Rapids,IA,Midwest,small_hub,primary,US,True,2025
+CIU,Chippewa County International,Sault Ste. Marie,MI,Midwest,nonhub_primary,primary,US,True,2025
+CKB,North Central West Virginia,Clarksburg,WV,Southeast,nonhub_primary,primary,US,True,2025
+CLE,Cleveland-Hopkins International,Cleveland,OH,Midwest,medium_hub,primary,US,True,2025
+CLL,Easterwood Field,College Station,TX,Southwest,nonhub_primary,primary,US,True,2025
+CLT,Charlotte/Douglas International,Charlotte,NC,Southeast,large_hub,primary,US,True,2025
+CMH,John Glenn Columbus International,Columbus,OH,Midwest,medium_hub,primary,US,True,2025
+CMI,University of Illinois/Willard,Savoy,IL,Midwest,nonhub_primary,primary,US,True,2025
+CMX,Houghton County Memorial,Hancock,MI,Midwest,nonhub_primary,primary,US,True,2025
+CNM,Cavern City Air Terminal,Carlsbad,NM,Southwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+CNY,Canyonlands Regional,Moab,UT,Mountain West,nonhub_primary,primary,US,True,2025
+COD,Yellowstone Regional,Cody,WY,Mountain West,nonhub_primary,primary,US,True,2025
+COS,City of Colorado Springs Municipal,Colorado Springs,CO,Mountain West,small_hub,primary,US,True,2025
+COU,Columbia Regional,Columbia,MO,Midwest,nonhub_primary,primary,US,True,2025
+CPR,Casper/Natrona County International,Casper,WY,Mountain West,nonhub_primary,primary,US,True,2025
+CPX,Benjamin Rivera Noriega,Culebra,PR,US Territories / Other,nonhub_primary,primary,US,True,2025
+CRP,Corpus Christi International,Corpus Christi,TX,Southwest,nonhub_primary,primary,US,True,2025
+CRQ,McClellan-Palomar,Carlsbad,CA,Pacific,nonhub_primary,primary,US,True,2025
+CRW,West Virginia International Yeager,Charleston,WV,Southeast,nonhub_primary,primary,US,True,2025
+CSG,Columbus,Columbus,GA,Southeast,nonhub_primary,primary,US,True,2025
+CVG,Cincinnati/Northern Kentucky International,Hebron,KY,Southeast,medium_hub,primary,US,True,2025
+CVN,Clovis Regional,Clovis,NM,Southwest,nonhub_primary,primary,US,True,2025
+CWA,Central Wisconsin,Mosinee,WI,Midwest,nonhub_primary,primary,US,True,2025
+CXF,Coldfoot,Coldfoot,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+CYS,Cheyenne Regional/Jerry Olson Field,Cheyenne,WY,Mountain West,nonhub_primary,primary,US,True,2025
+D76,Robert /Bob/ Curtis Memorial,Noorvik,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+DAB,Daytona Beach International,Daytona Beach,FL,Southeast,nonhub_primary,primary,US,True,2025
+DAL,Dallas Love Field,Dallas,TX,Southwest,medium_hub,primary,US,True,2025
+DAY,James M Cox Dayton International,Dayton,OH,Midwest,small_hub,primary,US,True,2025
+DBQ,Dubuque Regional,Dubuque,IA,Midwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+DCA,Ronald Reagan Washington Ntl,Arlington,VA,Southeast,large_hub,primary,US,True,2025
+DDC,Dodge City Regional,Dodge City,KS,Midwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+DEC,Decatur,Decatur,IL,Midwest,nonhub_primary,primary,US,True,2025
+DEN,Denver International,Denver,CO,Mountain West,large_hub,primary,US,True,2025
+DFW,Dallas-Fort Worth International,Fort Worth,TX,Southwest,large_hub,primary,US,True,2025
+DHN,Dothan Regional,Dothan,AL,Southeast,nonhub_primary,primary,US,True,2025
+DIK,Dickinson/Theodore Roosevelt Regional,Dickinson,ND,Midwest,nonhub_primary,primary,US,True,2025
+DJT,President Donald J Trump International,West Palm Beach,FL,Southeast,medium_hub,primary,US,True,2025
+DLG,Dillingham,Dillingham,AK,Pacific,nonhub_primary,primary,US,True,2025
+DLH,Duluth International,Duluth,MN,Midwest,nonhub_primary,primary,US,True,2025
+DRO,Durango-La Plata County,Durango,CO,Mountain West,nonhub_primary,primary,US,True,2025
+DRT,Del Rio International,Del Rio,TX,Southwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2023
+DSM,Des Moines International,Des Moines,IA,Midwest,small_hub,primary,US,True,2025
+DTS,Destin Exec,Destin,FL,Southeast,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2022
+DTW,Detroit Metro Wayne County,Detroit,MI,Midwest,large_hub,primary,US,True,2025
+DUJ,Dubois Regional,Brookville,PA,Mid-Atlantic,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+DUT,Unalaska,Unalaska,AK,Pacific,nonhub_primary,primary,US,True,2025
+DUY,Kongiganak,Kongiganak,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+DVL,Devils Lake Regional,Devils Lake,ND,Midwest,nonhub_primary,primary,US,True,2025
+EAR,Kearney Regional,Kearney,NE,Midwest,nonhub_primary,primary,US,True,2025
+EAT,Pangborn Memorial,East Wenatchee,WA,Pacific,nonhub_primary,primary,US,True,2025
+EAU,Chippewa Valley Regional,Eau Claire,WI,Midwest,nonhub_primary,primary,US,True,2025
+ECP,Northwest Florida Beaches International,Panama City,FL,Southeast,small_hub,primary,US,True,2025
+EEK,Eek,Eek,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+EGE,Eagle County Regional,Eagle,CO,Mountain West,nonhub_primary,primary,US,True,2025
+EKO,Elko Regional,Elko,NV,Mountain West,nonhub_primary,primary,US,True,2025
+ELD,South Arkansas Regional at Goodwin Field,El Dorado,AR,Southeast,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2024
+ELM,Elmira/Corning Regional,Elmira,NY,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+ELP,El Paso International,El Paso,TX,Southwest,small_hub,primary,US,True,2025
+ENA,Kenai Municipal,Kenai,AK,Pacific,nonhub_primary,primary,US,True,2025
+ENM,Emmonak,Emmonak,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+ERI,Erie International/Tom Ridge Field,Erie,PA,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+ESC,Delta County,Escanaba,MI,Midwest,nonhub_primary,primary,US,True,2025
+EUG,Mahlon Sweet Field,Eugene,OR,Pacific,small_hub,primary,US,True,2025
+EVV,Evansville Regional,Evansville,IN,Midwest,nonhub_primary,primary,US,True,2025
+EWB,New Bedford Regional,New Bedford,MA,New England,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+EWN,Coastal Carolina Regional,New Bern,NC,Southeast,nonhub_primary,primary,US,True,2025
+EWR,Newark Liberty International,Newark,NJ,Mid-Atlantic,large_hub,primary,US,True,2025
+EYW,Key West International,Key West,FL,Southeast,small_hub,primary,US,True,2025
+FAI,Fairbanks International,Fairbanks,AK,Pacific,small_hub,primary,US,True,2025
+FAR,Hector International,Fargo,ND,Midwest,small_hub,primary,US,True,2025
+FAT,Fresno Yosemite International,Fresno,CA,Pacific,small_hub,primary,US,True,2025
+FAY,Fayetteville Regional/Grannis Field,Fayetteville,NC,Southeast,nonhub_primary,primary,US,True,2025
+FHR,Friday Harbor,Friday Harbor,WA,Pacific,nonhub_primary,primary,US,True,2025
+FLG,Flagstaff Pulliam,- Flagstaff,AZ,Southwest,nonhub_primary,primary,US,True,2025
+FLL,Fort Lauderdale/Hollywood International,Fort Lauderdale,FL,Southeast,large_hub,primary,US,True,2025
+FLO,Florence Regional,Florence,SC,Southeast,nonhub_primary,primary,US,True,2025
+FMN,Four Corners Regional,Farmington,NM,Southwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+FNL,Northern Colorado Regional,Loveland,CO,Mountain West,nonhub_primary,primary,US,True,2022
+FNT,Bishop International,Flint,MI,Midwest,nonhub_primary,primary,US,True,2025
+FOD,Fort Dodge Regional,Fort Dodge,IA,Midwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+FSD,Joe Foss Field,Sioux Falls,SD,Midwest,small_hub,primary,US,True,2025
+FSM,Fort Smith Regional,Fort Smith,AR,Southeast,nonhub_primary,primary,US,True,2025
+FWA,Fort Wayne International,Fort Wayne,IN,Midwest,nonhub_primary,primary,US,True,2025
+FXE,Fort Lauderdale Exec,Fort Lauderdale,FL,Southeast,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+FYU,Fort Yukon,Fort Yukon,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+GAL,Edward G Pitka Sr,Galena,AK,Pacific,nonhub_primary,primary,US,True,2025
+GAM,Gambell,Gambell,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+GCC,Northeast Wyoming Regional,Gillette,WY,Mountain West,nonhub_primary,primary,US,True,2025
+GCK,Garden City Regional,Garden City,KS,Midwest,nonhub_primary,primary,US,True,2025
+GDV,Dawson Community,Glendive,MT,Mountain West,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2022
+GEG,Spokane International,Spokane,WA,Pacific,small_hub,primary,US,True,2025
+GFK,Grand Forks International,Grand Forks,ND,Midwest,nonhub_primary,primary,US,True,2025
+GGG,East Texas Regional,Longview,TX,Southwest,nonhub_primary,primary,US,True,2025
+GGV,Kwigillingok,Kwigillingok,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+GGW,Wokal Field/Glasgow-Valley County,Glasgow,MT,Mountain West,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+GJT,Grand Junction Regional,Grand Junction,CO,Mountain West,nonhub_primary,primary,US,True,2025
+GLH,Greenville Mid-Delta,Greenville,MS,Southeast,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+GNV,Gainesville Regional,Gainesville,FL,Southeast,nonhub_primary,primary,US,True,2025
+GPI,Glacier Park International,Kalispell,MT,Mountain West,small_hub,primary,US,True,2025
+GPT,Gulfport-Biloxi International,Gulfport,MS,Southeast,nonhub_primary,primary,US,True,2025
+GRB,Green Bay/Austin Straubel International,Green Bay,WI,Midwest,nonhub_primary,primary,US,True,2025
+GRI,Central Nebraska Regional,Grand Island,NE,Midwest,nonhub_primary,primary,US,True,2025
+GRK,Robert Gray AAF,Killeen,TX,Southwest,nonhub_primary,primary,US,True,2025
+GRO,Benjamin Taisacan Manglona International,Northern Islands (Municipality),MP,US Territories / Other,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+GRR,Gerald R Ford International,Grand Rapids,MI,Midwest,small_hub,primary,US,True,2025
+GSN,Francisco C Ada/Saipan International,Saipan,MP,US Territories / Other,nonhub_primary,primary,US,True,2025
+GSO,Piedmont Triad International,Greensboro,NC,Southeast,small_hub,primary,US,True,2025
+GSP,Greenville Spartanburg International,Greer,SC,Southeast,small_hub,primary,US,True,2025
+GST,Gustavus,Gustavus,AK,Pacific,nonhub_primary,primary,US,True,2025
+GTF,Great Falls International,Great Falls,MT,Mountain West,nonhub_primary,primary,US,True,2025
+GTR,Golden Triangle Regional,Columbus,MS,Southeast,nonhub_primary,primary,US,True,2025
+GUC,Gunnison-Crested Butte Regional,Gunnison,CO,Mountain West,nonhub_primary,primary,US,True,2025
+GUM,Guam International,Tamuning,GU,US Territories / Other,small_hub,primary,US,True,2025
+GUP,Gallup Municipal,Gallup,NM,Southwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+HDN,Yampa Valley,Hayden,CO,Mountain West,nonhub_primary,primary,US,True,2025
+HGR,Hagerstown Regional/Richard A Henson Field,Hagerstown,MD,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+HHR,Jack Northrop Field/Hawthorne Municipal,Hawthorne,CA,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+HIB,Range Regional,Hibbing,MN,Midwest,nonhub_primary,primary,US,True,2025
+HLA,Huslia,Huslia,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+HLN,Helena Regional,Helena,MT,Mountain West,nonhub_primary,primary,US,True,2025
+HNH,Hoonah,Hoonah,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+HNL,Daniel K Inouye International,Honolulu,HI,Pacific,large_hub,primary,US,True,2025
+HNM,Hana,Hana,HI,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2024
+HNS,Haines,Haines,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+HOB,Lea County Regional,Hobbs,NM,Southwest,nonhub_primary,primary,US,True,2025
+HOM,Homer,Homer,AK,Pacific,nonhub_primary,primary,US,True,2025
+HOT,Memorial Field,Hot Springs,AR,Southeast,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+HOU,William P Hobby,Houston,TX,Southwest,medium_hub,primary,US,True,2025
+HPB,Hooper Bay,Hooper Bay,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+HPN,Westchester County,White Plains,NY,Mid-Atlantic,small_hub,primary,US,True,2025
+HRL,Valley International,Harlingen,TX,Southwest,small_hub,primary,US,True,2025
+HRO,Boone County,Harrison,AR,Southeast,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+HSV,Huntsville International-Carl T Jones Field,Huntsville,AL,Southeast,small_hub,primary,US,True,2025
+HTS,Tri-State/Milton J Ferguson Field,Huntington,WV,Southeast,nonhub_primary,primary,US,True,2025
+HVN,Tweed/New Haven,New Haven,CT,New England,small_hub,primary,US,True,2025
+HVR,Havre City-County,Havre,MT,Mountain West,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+HXD,Hilton Head,Hilton Head Island,SC,Southeast,nonhub_primary,primary,US,True,2025
+HYA,Cape Cod Gateway,Hyannis,MA,New England,nonhub_primary,primary,US,True,2025
+HYS,Hays Regional,Hays,KS,Midwest,nonhub_primary,primary,US,True,2025
+IAD,Washington Dulles International,Dulles,VA,Southeast,large_hub,primary,US,True,2025
+IAG,Niagara Falls International,Niagara Falls,NY,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+IAH,George Bush Intcntl/Houston,Houston,TX,Southwest,large_hub,primary,US,True,2025
+IAN,Bob Baker Memorial,Kiana,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+ICT,Wichita Dwight D Eisenhower Ntl,Wichita,KS,Midwest,small_hub,primary,US,True,2025
+IDA,Idaho Falls Regional,Idaho Falls,ID,Mountain West,nonhub_primary,primary,US,True,2025
+IFP,Laughlin/Bullhead International,Bullhead City,AZ,Southwest,nonhub_primary,primary,US,True,2025
+IIK,Kipnuk,Kipnuk,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+ILG,New Castle,Wilmington,DE,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+ILI,Iliamna,Iliamna,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+ILM,Wilmington International,Wilmington,NC,Southeast,small_hub,primary,US,True,2025
+IMT,Ford,Iron Mountain,MI,Midwest,nonhub_primary,primary,US,True,2025
+IND,Indianapolis International,Indianapolis,IN,Midwest,medium_hub,primary,US,True,2025
+INL,Falls International/Einarson Field,International Falls,MN,Midwest,nonhub_primary,primary,US,True,2025
+IPL,Imperial County,Imperial,CA,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+IRK,Kirksville Regional,Kirksville,MO,Midwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+ISP,Long Island MacArthur,Islip,NY,Mid-Atlantic,small_hub,primary,US,True,2025
+ITH,Ithaca Tompkins International,Ithaca,NY,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+ITO,Hilo International,Hilo,HI,Pacific,small_hub,primary,US,True,2025
+IWA,Mesa Gateway,Mesa,AZ,Southwest,small_hub,primary,US,True,2025
+IWD,Gogebic/Iron County,Ironwood,MI,Midwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+JAC,Jackson Hole,Jackson,WY,Mountain West,small_hub,primary,US,True,2025
+JAN,Jackson-Medgar Wiley Evers International,Jackson,MS,Southeast,small_hub,primary,US,True,2025
+JAX,Jacksonville International,Jacksonville,FL,Southeast,medium_hub,primary,US,True,2025
+JBR,Jonesboro Municipal,Jonesboro,AR,Southeast,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2022
+JFK,John F Kennedy International,New York,NY,Mid-Atlantic,large_hub,primary,US,True,2025
+JKA,Gulf Shores International/Jack Edwards Field,Gulf Shores,AL,Southeast,nonhub_primary,primary,US,True,2025
+JLN,Joplin Regional,Joplin,MO,Midwest,nonhub_primary,primary,US,True,2025
+JMS,Jamestown Regional,Jamestown,ND,Midwest,nonhub_primary,primary,US,True,2025
+JNU,Juneau International,Juneau,AK,Pacific,nonhub_primary,primary,US,True,2025
+JQF,Concord-Padgett Regional,Concord,NC,Southeast,nonhub_primary,primary,US,True,2025
+JST,John Murtha Johnstown/Cambria County,Johnstown,PA,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+KAE,Kake,Kake,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2022
+KLG,Kalskag,Upper Kalskag (native name: Kalskag),AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+KOA,Ellison Onizuka Kona International at Keahole,Kailua Kona,HI,Pacific,small_hub,primary,US,True,2025
+KSM,St Mary's,Saint Mary's,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+KTN,Ketchikan International,Ketchikan,AK,Pacific,nonhub_primary,primary,US,True,2025
+KVC,King Cove,King Cove,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2022
+KVL,Kivalina,Kivalina,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+KWT,Kwethluk,Kwethluk,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+LAF,Purdue University,West Lafayette,IN,Midwest,nonhub_primary,primary,US,True,2025
+LAL,Lakeland Linder International,Lakeland,FL,Southeast,nonhub_primary,primary,US,True,2025
+LAN,Capital Region International,Clinton (Township of),MI,Midwest,nonhub_primary,primary,US,True,2025
+LAR,Laramie Regional,Laramie,WY,Mountain West,nonhub_primary,primary,US,True,2025
+LAS,Harry Reid International,Las Vegas,NV,Mountain West,large_hub,primary,US,True,2025
+LAW,Lawton-Fort Sill Regional,Lawton,OK,Southwest,nonhub_primary,primary,US,True,2025
+LAX,Los Angeles International,Los Angeles,CA,Pacific,large_hub,primary,US,True,2025
+LBB,Lubbock Preston Smith International,Lubbock,TX,Southwest,small_hub,primary,US,True,2025
+LBE,Arnold Palmer Regional,Latrobe,PA,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+LBF,North Platte Regional/Lee Bird Field,North Platte,NE,Midwest,nonhub_primary,primary,US,True,2025
+LBL,Liberal Mid-America Regional,Liberal,KS,Midwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+LCH,Lake Charles Regional,Lake Charles,LA,Southeast,nonhub_primary,primary,US,True,2025
+LCK,Rickenbacker International,Columbus,OH,Midwest,nonhub_primary,primary,US,True,2025
+LEB,Lebanon Municipal,Lebanon,NH,New England,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+LEX,Blue Grass,Lexington,KY,Southeast,small_hub,primary,US,True,2025
+LFT,Lafayette Regional/Paul Fournet Field,Lafayette,LA,Southeast,nonhub_primary,primary,US,True,2025
+LGA,Laguardia,New York,NY,Mid-Atlantic,large_hub,primary,US,True,2025
+LGB,Long Beach (Daugherty Field),Long Beach,CA,Pacific,small_hub,primary,US,True,2025
+LIH,Lihue,Lihue,HI,Pacific,small_hub,primary,US,True,2025
+LIT,Bill and Hillary Clinton Ntl/Adams Field,Little Rock,AR,Southeast,small_hub,primary,US,True,2025
+LNK,Lincoln,Lincoln,NE,Midwest,nonhub_primary,primary,US,True,2025
+LNS,Lancaster,Lititz,PA,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+LNY,Lanai,Lanai City,HI,Pacific,nonhub_primary,primary,US,True,2025
+LRD,Laredo International,Laredo,TX,Southwest,nonhub_primary,primary,US,True,2025
+LSE,La Crosse Regional,La Crosse,WI,Midwest,nonhub_primary,primary,US,True,2025
+LUP,Kalaupapa,Kalaupapa,HI,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+LWB,Greenbrier Valley,Lewisburg,WV,Southeast,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+LWS,Lewiston/Nez Perce County,Lewiston,ID,Mountain West,nonhub_primary,primary,US,True,2025
+LYH,Lynchburg Regional/Preston Glenn Field,Timberlake,VA,Southeast,nonhub_primary,primary,US,True,2025
+MAF,Midland International Air And Space Port,Midland,TX,Southwest,small_hub,primary,US,True,2025
+MAZ,Eugenio Maria De Hostos,Mayaguez,PR,US Territories / Other,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+MBL,Manistee County/Blacker,Manistee,MI,Midwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+MBS,MBS International,Saginaw,MI,Midwest,nonhub_primary,primary,US,True,2025
+MCE,Merced Yosemite Regional,Merced,CA,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+MCG,McGrath,McGrath,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+MCI,Kansas City International,Kansas City,MO,Midwest,medium_hub,primary,US,True,2025
+MCK,McCook Ben Nelson Regional,McCook,NE,Midwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2024
+MCN,Middle Georgia Regional,Macon,GA,Southeast,nonhub_primary,primary,US,True,2025
+MCO,Orlando International,Orlando,FL,Southeast,large_hub,primary,US,True,2025
+MCW,Mason City Municipal,Clear Lake,IA,Midwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+MDM,Marshall Don Hunter Sr,Marshall,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+MDT,Harrisburg International,Harrisburg,PA,Mid-Atlantic,small_hub,primary,US,True,2025
+MDW,Chicago Midway International,Chicago,IL,Midwest,medium_hub,primary,US,True,2025
+MEI,Key Field,Meridian,MS,Southeast,nonhub_primary,primary,US,True,2025
+MEM,Frederick W Smith International/Memphis,Memphis,TN,Southeast,small_hub,primary,US,True,2025
+MFE,McAllen International,McAllen,TX,Southwest,small_hub,primary,US,True,2025
+MFR,Rogue Valley International/Medford,Medford,OR,Pacific,small_hub,primary,US,True,2025
+MGM,Montgomery Regional (Dannelly Field),Montgomery,AL,Southeast,nonhub_primary,primary,US,True,2025
+MGW,Morgantown Municipal/Walter L Bill Hart Field,Morgantown,WV,Southeast,nonhub_primary,primary,US,True,2025
+MHK,Manhattan Regional,Manhattan,KS,Midwest,nonhub_primary,primary,US,True,2025
+MHT,Manchester Boston Regional,Manchester,NH,New England,small_hub,primary,US,True,2025
+MIA,Miami International,Miami,FL,Southeast,large_hub,primary,US,True,2025
+MKE,General Mitchell International,Milwaukee,WI,Midwest,medium_hub,primary,US,True,2025
+MKG,Muskegon County,Muskegon,MI,Midwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+MKK,Molokai,Kaunakakai,HI,Pacific,nonhub_primary,primary,US,True,2025
+MKL,Jackson Regional,Jackson,TN,Southeast,nonhub_primary,primary,US,True,2025
+MLB,Melbourne Orlando International,Melbourne,FL,Southeast,nonhub_primary,primary,US,True,2025
+MLI,Quad Cities International,Moline,IL,Midwest,nonhub_primary,primary,US,True,2025
+MLU,Monroe Regional,Monroe,LA,Southeast,nonhub_primary,primary,US,True,2025
+MMH,Mammoth Yosemite,Mammoth Lakes,CA,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+MOB,Mobile Regional,Mobile,AL,Southeast,nonhub_primary,primary,US,True,2025
+MOT,Minot International,Minot,ND,Midwest,nonhub_primary,primary,US,True,2025
+MOU,Mountain Village,Mountain Village,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+MRI,Merrill Field,Anchorage,AK,Pacific,nonhub_primary,primary,US,True,2025
+MRY,Monterey Regional,Monterey,CA,Pacific,nonhub_primary,primary,US,True,2025
+MSL,Northwest Alabama Regional,Muscle Shoals,AL,Southeast,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+MSN,Dane County Regional/Truax Field,Madison,WI,Midwest,small_hub,primary,US,True,2025
+MSO,Missoula Montana,Missoula,MT,Mountain West,small_hub,primary,US,True,2025
+MSP,Minneapolis-St Paul International/Wold-Chamberlain,Minneapolis,MN,Midwest,large_hub,primary,US,True,2025
+MSS,Massena International-Richards Field,Massena,NY,Mid-Atlantic,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+MSY,Louis Armstrong New Orleans International,Kenner,LA,Southeast,medium_hub,primary,US,True,2025
+MTJ,Montrose Regional,Montrose,CO,Mountain West,nonhub_primary,primary,US,True,2025
+MUE,Waimea-Kohala,Kamuela,HI,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+MVY,Martha's Vineyard,Vineyard Haven,MA,New England,nonhub_primary,primary,US,True,2025
+MWA,Veterans Airport of Southern Illinois,Marion,IL,Midwest,nonhub_primary,primary,US,True,2025
+MYR,Myrtle Beach International,Myrtle Beach,SC,Southeast,small_hub,primary,US,True,2025
+NUL,Nulato,Nulato,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+NYL,Yuma MCAS/Yuma International,Yuma,AZ,Southwest,nonhub_primary,primary,US,True,2025
+OAJ,Albert J Ellis,Richlands,NC,Southeast,nonhub_primary,primary,US,True,2025
+OAK,Oakland San Francisco Bay,Oakland,CA,Pacific,medium_hub,primary,US,True,2025
+OGD,Ogden-Hinckley,Ogden,UT,Mountain West,nonhub_primary,primary,US,True,2025
+OGG,Kahului,Kahului,HI,Pacific,medium_hub,primary,US,True,2025
+OGS,Ogdensburg International,Ogdensburg,NY,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+OKC,Okc Will Rogers International,Oklahoma City,OK,Southwest,small_hub,primary,US,True,2025
+OLF,L M Clayton,Wolf Point,MT,Mountain West,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+OMA,Eppley Airfield,Omaha,NE,Midwest,medium_hub,primary,US,True,2025
+OME,Nome,Nome,AK,Pacific,nonhub_primary,primary,US,True,2025
+ONT,Ontario International,Ontario,CA,Pacific,medium_hub,primary,US,True,2025
+OOK,Toksook Bay,Toksook Bay,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+ORD,Chicago O'Hare International,Chicago,IL,Midwest,large_hub,primary,US,True,2025
+ORF,Norfolk International,Norfolk,VA,Southeast,medium_hub,primary,US,True,2025
+ORH,Worcester Regional,Worcester,MA,New England,nonhub_primary,primary,US,True,2025
+ORS,Orcas Island,Eastsound,WA,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+OTH,Southwest Oregon Regional,North Bend,OR,Pacific,nonhub_primary,primary,US,True,2025
+OTZ,Ralph Wien Memorial,Kotzebue,AK,Pacific,nonhub_primary,primary,US,True,2025
+OWB,Owensboro/Daviess County Regional,Owensboro,KY,Southeast,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+PAE,Seattle Paine Field International,Everett,WA,Pacific,nonhub_primary,primary,US,True,2025
+PAH,Barkley Regional,Paducah,KY,Southeast,nonhub_primary,primary,US,True,2025
+PBG,Plattsburgh International,Plattsburgh,NY,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+PBI,Palm Beach International,West Palm Beach,FL,Southeast,medium_hub,primary,US,True,2024
+PDT,Eastern Oregon Regional at Pendleton,Pendleton,OR,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+PDX,Portland International,Portland,OR,Pacific,medium_hub,primary,US,True,2025
+PGA,Page Municipal,Page,AZ,Southwest,nonhub_primary,primary,US,True,2025
+PGD,Punta Gorda,Punta Gorda,FL,Southeast,small_hub,primary,US,True,2025
+PGV,Pitt-Greenville,Greenville,NC,Southeast,nonhub_primary,primary,US,True,2025
+PHF,Newport News/Williamsburg International,Newport News,VA,Southeast,nonhub_primary,primary,US,True,2025
+PHL,Philadelphia International,Philadelphia,PA,Mid-Atlantic,large_hub,primary,US,True,2025
+PHO,Point Hope,Point Hope,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+PHX,Phoenix Sky Harbor International,Phoenix,AZ,Southwest,large_hub,primary,US,True,2025
+PIA,General Downing - Peoria International,Peoria,IL,Midwest,nonhub_primary,primary,US,True,2025
+PIB,Hattiesburg/Laurel Regional,Moselle,MS,Southeast,nonhub_primary,primary,US,True,2025
+PIE,St Pete-Clearwater International,Clearwater,FL,Southeast,small_hub,primary,US,True,2025
+PIH,Pocatello Regional,Arbon Valley,ID,Mountain West,nonhub_primary,primary,US,True,2025
+PIR,Pierre Regional,Pierre,SD,Midwest,nonhub_primary,primary,US,True,2025
+PIT,Pittsburgh International,Pittsburgh,PA,Mid-Atlantic,medium_hub,primary,US,True,2025
+PKB,Mid-Ohio Valley Regional,Parkersburg,WV,Southeast,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+PLN,Pellston Regional/Emmet County,Pellston,MI,Midwest,nonhub_primary,primary,US,True,2025
+PNS,Pensacola International,Pensacola,FL,Southeast,small_hub,primary,US,True,2025
+PPG,Pago Pago International,Pago Pago,AS,US Territories / Other,nonhub_primary,primary,US,True,2025
+PQI,Presque Isle International,Presque Isle,ME,New England,nonhub_primary,primary,US,True,2025
+PRC,Prescott Regional/Ernest A Love Field,Prescott,AZ,Southwest,nonhub_primary,primary,US,True,2025
+PSC,Tri-Cities,Pasco,WA,Pacific,small_hub,primary,US,True,2025
+PSE,Mercedita,Ponce,PR,US Territories / Other,nonhub_primary,primary,US,True,2025
+PSG,Petersburg James A Johnson,Petersburg,AK,Pacific,nonhub_primary,primary,US,True,2025
+PSM,Portsmouth International at Pease,Portsmouth,NH,New England,nonhub_primary,primary,US,True,2025
+PSP,Palm Springs International,Palm Springs,CA,Pacific,small_hub,primary,US,True,2025
+PUB,Pueblo Memorial,Pueblo,CO,Mountain West,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+PUW,Pullman/Moscow Regional,Pullman,WA,Pacific,nonhub_primary,primary,US,True,2025
+PVC,Provincetown Municipal,Provincetown,MA,New England,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+PVD,Rhode Island Tf Green International,Warwick,RI,New England,small_hub,primary,US,True,2025
+PVU,Provo Municipal,Provo,UT,Mountain West,small_hub,primary,US,True,2025
+PWM,Portland International Jetport,Portland,ME,New England,small_hub,primary,US,True,2025
+RAP,Rapid City Regional,Rapid City,SD,Midwest,nonhub_primary,primary,US,True,2025
+RDD,Redding Regional,Redding,CA,Pacific,nonhub_primary,primary,US,True,2025
+RDM,Roberts Field/Redmond Municipal,Redmond,OR,Pacific,small_hub,primary,US,True,2025
+RDU,Raleigh-Durham International,Raleigh,NC,Southeast,medium_hub,primary,US,True,2025
+RFD,Chicago/Rockford International,Rockford,IL,Midwest,nonhub_primary,primary,US,True,2025
+RHI,Rhinelander/Oneida County,Rhinelander,WI,Midwest,nonhub_primary,primary,US,True,2025
+RIC,Richmond International,Highland Springs,VA,Southeast,medium_hub,primary,US,True,2025
+RIW,Central Wyoming Regional,Riverton,WY,Mountain West,nonhub_primary,primary,US,True,2025
+RKD,Knox County Regional,Rockland,ME,New England,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+RKS,Southwest Wyoming Regional,Rock Springs,WY,Mountain West,nonhub_primary,primary,US,True,2025
+RNO,Reno/Tahoe International,Reno,NV,Mountain West,small_hub,primary,US,True,2025
+ROA,Roanoke/Blacksburg Regional (Woodrum Field),Roanoke,VA,Southeast,nonhub_primary,primary,US,True,2025
+ROC,Frederick Douglass/Greater Rochester International,Rochester,NY,Mid-Atlantic,small_hub,primary,US,True,2025
+ROW,Roswell Air Center,Roswell,NM,Southwest,nonhub_primary,primary,US,True,2025
+RSH,Russian Mission,Russian Mission,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+RST,Rochester International,Rochester,MN,Midwest,nonhub_primary,primary,US,True,2025
+RSW,Southwest Florida International,Fort Myers,FL,Southeast,medium_hub,primary,US,True,2025
+RUT,Rutland/Southern Vermont Regional,Rutland,VT,New England,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+RVR,Jose Aponte De La Torre,Ceiba,PR,US Territories / Other,nonhub_primary,primary,US,True,2025
+S31,Lopez Island,Lopez,WA,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2022
+SAF,Santa Fe Regional,Santa Fe,NM,Southwest,nonhub_primary,primary,US,True,2025
+SAN,San Diego International,San Diego,CA,Pacific,large_hub,primary,US,True,2025
+SAT,San Antonio International,San Antonio,TX,Southwest,medium_hub,primary,US,True,2025
+SAV,Savannah/Hilton Head International,Savannah,GA,Southeast,small_hub,primary,US,True,2025
+SAW,Marquette/Sawyer Regional,Gwinn,MI,Midwest,nonhub_primary,primary,US,True,2025
+SBA,Santa Barbara Municipal,Santa Barbara,CA,Pacific,small_hub,primary,US,True,2025
+SBD,San Bernardino International,San Bernardino,CA,Pacific,nonhub_primary,primary,US,True,2025
+SBN,South Bend International,South Bend,IN,Midwest,small_hub,primary,US,True,2025
+SBP,San Luis Obispo County Regional,San Luis Obispo,CA,Pacific,nonhub_primary,primary,US,True,2025
+SBY,Salisbury-Ocean City Wicomico Regional,Salisbury,MD,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+SCC,Deadhorse,Deadhorse,AK,Pacific,nonhub_primary,primary,US,True,2025
+SCK,Stockton Metro,Stockton,CA,Pacific,nonhub_primary,primary,US,True,2025
+SCM,Scammon Bay,Scammon Bay,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+SDF,Louisville Muhammad Ali International,Louisville,KY,Southeast,small_hub,primary,US,True,2025
+SDP,Sand Point,Sand Point,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2024
+SDY,Sidney-Richland Regional,Sidney,MT,Mountain West,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+SEA,Seattle-Tacoma International,Seattle,WA,Pacific,large_hub,primary,US,True,2025
+SFB,Orlando Sanford International,Sanford,FL,Southeast,small_hub,primary,US,True,2025
+SFO,San Francisco International,San Francisco International Airport,CA,Pacific,large_hub,primary,US,True,2025
+SGF,Springfield-Branson Ntl,Springfield,MO,Midwest,small_hub,primary,US,True,2025
+SGU,St George Regional,St. George,UT,Mountain West,nonhub_primary,primary,US,True,2025
+SGY,Skagway,Skagway,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+SHD,Shenandoah Valley Regional,Weyers Cave,VA,Southeast,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+SHH,Shishmaref,Shishmaref,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+SHR,Sheridan County,Sheridan,WY,Mountain West,nonhub_primary,primary,US,True,2025
+SHV,Shreveport Regional,Shreveport,LA,Southeast,nonhub_primary,primary,US,True,2025
+SIG,Fernando Luis Ribas Dominicci,San Juan,PR,US Territories / Other,nonhub_primary,primary,US,True,2025
+SIT,Sitka Rocky Gutierrez,Sitka,AK,Pacific,nonhub_primary,primary,US,True,2025
+SJC,Norman Y Mineta San Jose International,San Jose,CA,Pacific,medium_hub,primary,US,True,2025
+SJT,San Angelo Regional/Mathis Field,San Angelo,TX,Southwest,nonhub_primary,primary,US,True,2025
+SJU,Luis Munoz Marin International,San Juan,PR,US Territories / Other,medium_hub,primary,US,True,2025
+SKX,Taos Regional,Taos,NM,Southwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+SLC,Salt Lake City International,Salt Lake City,UT,Mountain West,large_hub,primary,US,True,2025
+SLE,McNary Field,Salem,OR,Pacific,nonhub_primary,primary,US,True,2025
+SLK,Adirondack Regional,Saranac Lake,NY,Mid-Atlantic,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+SLN,Salina Regional,Salina,KS,Midwest,nonhub_primary,primary,US,True,2025
+SMF,Sacramento International,Sacramento,CA,Pacific,medium_hub,primary,US,True,2025
+SMX,Santa Maria Public/Capt G Allan Hancock Field,Santa Maria,CA,Pacific,nonhub_primary,primary,US,True,2025
+SNA,John Wayne/Orange County,Santa Ana,CA,Pacific,medium_hub,primary,US,True,2025
+SOV,Seldovia,Seldovia,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+SOW,Show Low Regional,Show Low,AZ,Southwest,nonhub_primary,primary,US,True,2025
+SPI,Abraham Lincoln Capital,Springfield,IL,Midwest,nonhub_primary,primary,US,True,2025
+SPS,Sheppard AFB/Wichita Falls Municipal,Wichita Falls,TX,Southwest,nonhub_primary,primary,US,True,2025
+SQL,San Carlos,San Carlos,CA,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2022
+SRQ,Sarasota/Bradenton International,Sarasota,FL,Southeast,small_hub,primary,US,True,2025
+STC,St Cloud Sky Central,St. Cloud,MN,Midwest,nonhub_primary,primary,US,True,2025
+STL,St Louis Lambert International,St. Louis,MO,Midwest,medium_hub,primary,US,True,2025
+STS,Charles M Schulz/Sonoma County,Santa Rosa,CA,Pacific,nonhub_primary,primary,US,True,2025
+STT,Cyril E King,Charlotte Amalie,VI,US Territories / Other,small_hub,primary,US,True,2025
+STX,Henry E Rohlsen,Christiansted,VI,US Territories / Other,nonhub_primary,primary,US,True,2025
+SUA,Witham Field,Stuart,FL,Southeast,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+SUN,Friedman Memorial,Hailey,ID,Mountain West,nonhub_primary,primary,US,True,2025
+SUX,Sioux Gateway/Brig General Bud Day Field,Sioux City,IA,Midwest,nonhub_primary,primary,US,True,2025
+SVA,Savoonga,Savoonga,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+SVC,Grant County,Silver City,NM,Southwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+SWF,New York Stewart International,Newburgh,NY,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+SWO,Stillwater Regional,Stillwater,OK,Southwest,nonhub_primary,primary,US,True,2025
+SYR,Syracuse Hancock International,Syracuse,NY,Mid-Atlantic,small_hub,primary,US,True,2025
+TBN,Waynesville-St Robert Regional Forney Field,Fort Leonard Wood (U.S. Army),MO,Midwest,nonhub_primary,primary,US,True,2025
+TEX,Telluride Regional,Telluride,CO,Mountain West,nonhub_primary,primary,US,True,2025
+TLH,Tallahassee International,Tallahassee,FL,Southeast,nonhub_primary,primary,US,True,2025
+TLT,Tuluksak,Tuluksak,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+TNI,Francisco Manglona Borja/Tinian International,Tinian (Municipality),MP,US Territories / Other,nonhub_primary,primary,US,True,2025
+TOG,Togiak,Togiak,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+TOL,Eugene F Kranz Toledo Express,Toledo,OH,Midwest,nonhub_primary,primary,US,True,2025
+TPA,Tampa International,Tampa,FL,Southeast,large_hub,primary,US,True,2025
+TRI,Tri-Cities,Bristol/Johnson/Kingsport,TN,Southeast,nonhub_primary,primary,US,True,2025
+TTN,Trenton Mercer,Trenton,NJ,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+TUL,Tulsa International,Tulsa,OK,Southwest,small_hub,primary,US,True,2025
+TUP,Tupelo Regional,Tupelo,MS,Southeast,nonhub_primary,primary,US,True,2025
+TUS,Tucson International,Tucson International Airport,AZ,Southwest,small_hub,primary,US,True,2025
+TVC,Cherry Capital,Traverse City,MI,Midwest,nonhub_primary,primary,US,True,2025
+TVF,Thief River Falls Regional,Thief River Falls,MN,Midwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+TWF,Joslin Field/Magic Valley Regional,Twin Falls,ID,Mountain West,nonhub_primary,primary,US,True,2025
+TXK,Texarkana Regional-Webb Field,Texarkana,AR,Southeast,nonhub_primary,primary,US,True,2025
+TYR,Tyler Pounds Regional,Tyler,TX,Southwest,nonhub_primary,primary,US,True,2025
+TYS,McGhee Tyson,Alcoa,TN,Southeast,small_hub,primary,US,True,2025
+UIN,Quincy Regional-Baldwin Field,Quincy,IL,Midwest,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+UNK,Unalakleet,Unalakleet,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+UNV,State College Regional,State College,PA,Mid-Atlantic,nonhub_primary,primary,US,True,2025
+VAK,Chevak,Chevak,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+VCT,Victoria Regional,Victoria,TX,Southwest,nonhub_primary,primary,US,True,2025
+VDZ,Valdez Pioneer Field,Valdez,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+VEL,Vernal Regional,Vernal,UT,Mountain West,nonhub_primary,primary,US,True,2025
+VLD,Valdosta Regional,Valdosta,GA,Southeast,nonhub_primary,primary,US,True,2025
+VPS,Eglin AFB/Destin-Ft Walton Beach,Valparaiso,FL,Southeast,small_hub,primary,US,True,2025
+VQS,Antonio Rivera Rodriguez,Vieques,PR,US Territories / Other,nonhub_primary,primary,US,True,2025
+VRB,Vero Beach Regional,Vero Beach,FL,Southeast,nonhub_primary,primary,US,True,2025
+W33,Friday Harbor,Friday Harbor,WA,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+WLK,Selawik,Selawik,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+WRG,Wrangell,Wrangell,AK,Pacific,nonhub_primary,primary,US,True,2025
+WST,Westerly State,Westerly,RI,New England,nonhub_primary,primary,US,True,2025
+WTK,Noatak,Noatak,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+WYS,Yellowstone,West Yellowstone,MT,Mountain West,nonhub_primary,primary,US,True,2025
+XNA,Northwest Arkansas Ntl,Bentonville,AR,Southeast,small_hub,primary,US,True,2025
+XWA,Williston Basin International,Williston,ND,Midwest,nonhub_primary,primary,US,True,2025
+YAK,Yakutat,Yakutat,AK,Pacific,nonhub_primary,primary,US,True,2025
+YKM,Yakima Air Trml/McAllister Field,Yakima,WA,Pacific,nonhub_primary,primary,US,True,2025
+YNG,Youngstown/Warren Regional,Youngstown,OH,Midwest,nonhub_primary,primary,US,True,2024
+Z09,Kasigluk,Kasigluk,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025
+Z13,Akiachak,Akiachak,AK,Pacific,nonprimary_commercial_service,nonprimary_commercial_service,US,True,2025

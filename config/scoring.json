@@ -1,0 +1,18 @@
+{
+  "model_version": "1.0",
+  "long_haul_threshold_miles": 2500,
+  "peer_group_min_size": 20,
+  "winsorization": {"lower": 0.05, "upper": 0.95},
+  "classification_thresholds": {
+    "strong_candidate": 80,
+    "promising_candidate": 65,
+    "watchlist": 50,
+    "weak_evidence": 35
+  },
+  "confidence_weights": {
+    "coverage": 0.40,
+    "freshness": 0.25,
+    "source_quality": 0.25,
+    "rank_stability": 0.10
+  }
+}

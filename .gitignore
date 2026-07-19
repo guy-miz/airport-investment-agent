@@ -1,0 +1,26 @@
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+.streamlit/secrets.toml
+.venv/
+
+# Local machine-specific Claude Code permissions (paths, temp dirs) — not shared config.
+.claude/settings.local.json
+
+# Internal Claude Code build-process meta files — not part of the shared deliverable.
+HANDOFF_START_HERE.md
+HANDOFF_MANIFEST.md
+HOW_TO_USE_WITH_CLAUDE_HE.md
+prompts/
+docs/implementation-plan.md
+
+# Large reproducible downloads. Re-fetch with scripts/fetch_*.py; the packaged
+# DuckDB snapshot in data/ is what the application actually reads.
+# data/raw/faa/ is deliberately NOT ignored: those workbooks are the packaged
+# FAA source of record retained for reproducibility.
+data/raw/bts/
+data/raw/faa_nasr/
+data/raw/census_bea/
+data/raw/tourism/
+data/raw/osm_ski/
